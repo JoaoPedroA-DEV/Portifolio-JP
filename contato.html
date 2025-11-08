@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Portifólio</title>
+    <link rel="shortcut icon" href="imagens/LogosJP.png" type="image/x-icon">
+    <link rel="stylesheet" href="contato.css">
+</head>
+
+<body>
+    <div id="menu">
+        <div id="sandicon" onclick="abrirmenusan()"><svg id="svgmenu" xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                <path
+                    d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+            </svg></div>
+        <a id="imglogo" href="index.html"><img id="logojota" src="imagens/LogosJP.png" alt=""></a>
+
+        <div id="btnsdentromen">
+            <a href="index.html" class="iconmen">Início</a>
+            <a href="sobre.html" class="iconmen">Sobre</a>
+            <a href="contato.html" class="iconmen">Contato</a>
+            <a href="skills.html" class="iconmen">Skills</a>
+            <label class="switch">
+                <input type="checkbox" id="checkpc" onclick="darkmode()">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </div>
+    <main>
+        <div id="cent">
+            <h2>Contate-Me</h2>
+            <form action="https://formspree.io/f/mwpaepjn" method="POST">
+
+                <label>Insira seu Nome:</label>
+                <input type="text" name="nome" id="inputnome" required>
+                <label>
+                    Insira seu Email:
+
+                </label>
+                <input type="email" name="email" id="email" required>
+                <label>
+                    Insira sua Mensagem:
+                </label>
+                <textarea name="texto" id="texto"></textarea required>
+                
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>© 2025 João Pedro Almeida Vieira Costa</p>
+    </footer>
+     <div id="menusandwich">
+        <span id="close">
+            <div onclick="fecharmenusan()">&times;</div>
+            <label class="switch">
+                <input type="checkbox" id="checkmobile" onclick="darkmodemob()">
+                <span class="slider round"></span>
+            </label>
+        </span>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="skills.html">Skills</a></li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
